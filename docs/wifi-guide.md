@@ -9,7 +9,7 @@ Follow these instructions to connect your PSLab over Wi-Fi.
 The PSLab v6 board and the ESP-01 module use separate firmware images.
 
 1. **Flash the PSLab v6 board:** Download the Wi-Fi variant, `pslab-firmware_v6_esp01.zip`, from the [PSLab firmware releases](https://github.com/fossasia/pslab-firmware/releases/latest). Extract `pslab-firmware.hex` from that archive and follow the [PSLab v6 flashing guide](hardware/flashing.md#pslab-v6).
-2. **Prepare the ESP-01:** If the module is not already running the PSLab Wi-Fi firmware, follow the [ESP-01 installation instructions](https://github.com/fossasia/pslab-esp01-firmware#install-the-released-firmware) to flash it separately.
+2. **Prepare the ESP-01:** If the module is not already running the PSLab Wi-Fi firmware, follow only the module-flashing steps in the [ESP-01 installation instructions](https://github.com/fossasia/pslab-esp01-firmware#install-the-released-firmware), then return here before attaching it.
 3. **Attach the module:** Turn off the PSLab board before plugging the ESP-01 into its dedicated socket.
 
 The Wi-Fi firmware disables USB communication with the app. The PSLab bootloader still works over USB, so you can reflash the regular v6 firmware from `pslab-firmware_v6.zip` to restore USB use. Both board archives contain a file called `pslab-firmware.hex`, so check the archive name before flashing.
