@@ -37,7 +37,7 @@ The following requirements need to be met to flash the firmware manually:
 - [Firmware](https://github.com/fossasia/pslab-firmware/releases) (the `.hex` file)
 - PSLab v6 board & USB cable
 - Python installed
-- [mcbootflash](https://github.com/fossasia/pslab-python) installed via `pip install mcbootflash`
+- [mcbootflash](https://bessman.github.io/mcbootflash/#installation) installed via `pip install mcbootflash`
 - **Windows only:** The CP210x Drivers from [Silicon Labs](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers)
 
 #### Flashing Steps
@@ -47,15 +47,18 @@ The following requirements need to be met to flash the firmware manually:
     - Press and hold the **BOOT** button.
     - Press and release the **RESET** button.
     - Release the **BOOT** button when the RGB-LED changes to purple.
-3. Run the following command:
+3. Replace `YOUR_PORT` with the board's serial port, then run the following command:
    ```bash
-   mcbootflash --port <portname> -b 460800 pslab-firmware.hex
+   mcbootflash --port "YOUR_PORT" --baudrate 460800 pslab-firmware.hex
    ```
 4. Reset or power cycle the board.
 
 !!! info "Finding the Port Name"
+    Run `python -m serial.tools.list_ports -v` using the Python environment where you installed mcbootflash. If you're unsure which port belongs to PSLab, compare the list before and after connecting the board.
+
     - **Windows:** Usually `COM3` or similar. Check the Device Manager under *Silicon Labs CP210x USB to UART Bridge*.
     - **Linux:** Usually `/dev/serial/by-id/usb-Silicon_Labs_CP2102N...`. The UUID part is unique for every board.
+    - **macOS:** Use the `/dev/cu.*` device listed for the board.
 
 ---
 
