@@ -1544,7 +1544,7 @@
 <li><a href="https://github.com/fossasia/pslab-firmware/releases">Firmware</a> (the <code>.hex</code> file)</li>
 <li>PSLab v6 board &amp; USB cable</li>
 <li>Python installed</li>
-<li><a href="https://github.com/fossasia/pslab-python">mcbootflash</a> installed via <code>pip install mcbootflash</code></li>
+<li><a href="https://bessman.github.io/mcbootflash/#installation">mcbootflash</a> installed via <code>pip install mcbootflash</code></li>
 <li><strong>Windows only:</strong> The CP210x Drivers from <a href="https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers">Silicon Labs</a></li>
 </ul>
 <h4 id="flashing-steps">Flashing Steps<a class="headerlink" href="#flashing-steps" title="Permanent link">&para;</a></h4>
@@ -1556,16 +1556,18 @@
 <li>Release the <strong>BOOT</strong> button when the RGB-LED changes to purple.</li>
 </ul>
 </li>
-<li>Run the following command:
-   <div class="highlight"><pre><span></span><code>mcbootflash<span class="w"> </span>--port<span class="w"> </span>&lt;portname&gt;<span class="w"> </span>-b<span class="w"> </span><span class="m">460800</span><span class="w"> </span>pslab-firmware.hex
+<li>Replace <code>YOUR_PORT</code> with the board's serial port, then run the following command:
+   <div class="highlight"><pre><span></span><code>mcbootflash<span class="w"> </span>--port<span class="w"> </span><span class="s2">"YOUR_PORT"</span><span class="w"> </span>--baudrate<span class="w"> </span><span class="m">460800</span><span class="w"> </span>pslab-firmware.hex
 </code></pre></div></li>
 <li>Reset or power cycle the board.</li>
 </ol>
 <div class="admonition info">
 <p class="admonition-title">Finding the Port Name</p>
+<p>Run <code>python3 -m serial.tools.list_ports -v</code> on macOS or Linux, or <code>py -m serial.tools.list_ports -v</code> on Windows. If you installed mcbootflash in a virtual environment, activate it and run <code>python -m serial.tools.list_ports -v</code> instead. To identify the board's port, compare the list before and after connecting it.</p>
 <ul>
 <li><strong>Windows:</strong> Usually <code>COM3</code> or similar. Check the Device Manager under <em>Silicon Labs CP210x USB to UART Bridge</em>.</li>
 <li><strong>Linux:</strong> Usually <code>/dev/serial/by-id/usb-Silicon_Labs_CP2102N...</code>. The UUID part is unique for every board.</li>
+<li><strong>macOS:</strong> Use the <code>/dev/cu.*</code> device listed for the board.</li>
 </ul>
 </div>
 <hr />
