@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../assets/logo.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -1349,10 +1349,13 @@
 <p>The PSLab v6 supports wireless connectivity via an <strong>ESP-01</strong> Wi-Fi module. This allows you to connect to the PSLab hardware without any USB cables. Wi-Fi connectivity is supported across all platforms, including <strong>Android, iOS, Desktop, and Web</strong>.</p>
 <p>Follow these instructions to connect your PSLab over Wi-Fi.</p>
 <h2 id="prerequisites">Prerequisites<a class="headerlink" href="#prerequisites" title="Permanent link">&para;</a></h2>
+<p>The PSLab v6 board and the ESP-01 module use separate firmware images.</p>
 <ol>
-<li><strong>Attach the ESP-01:</strong> Ensure that the ESP-01 chip is securely attached to the dedicated ESP-01 socket on your PSLab board.</li>
-<li><strong>Flash the Firmware:</strong> The ESP-01 module must be flashed with the correct PSLab Wi-Fi firmware. <em>(See the <a href="../hardware/flashing/">flashing guide</a> for detailed firmware flashing instructions if your chip is not already pre-flashed).</em></li>
+<li><strong>Flash the PSLab v6 board:</strong> Download the Wi-Fi variant, <code>pslab-firmware_v6_esp01.zip</code>, from the <a href="https://github.com/fossasia/pslab-firmware/releases/latest">PSLab firmware releases</a>. Extract <code>pslab-firmware.hex</code> from that archive and follow the <a href="../hardware/flashing/#pslab-v6">PSLab v6 flashing guide</a>.</li>
+<li><strong>Prepare the ESP-01:</strong> If the module is not already running the PSLab Wi-Fi firmware, follow only the module-flashing steps in the <a href="https://github.com/fossasia/pslab-esp01-firmware#install-the-released-firmware">ESP-01 installation instructions</a>, then return here before attaching it.</li>
+<li><strong>Attach the module:</strong> Turn off the PSLab board before plugging the ESP-01 into its dedicated socket.</li>
 </ol>
+<p>The Wi-Fi firmware disables USB communication with the app. The PSLab bootloader still works over USB, so you can reflash the regular v6 firmware from <code>pslab-firmware_v6.zip</code> to restore USB use. Both board archives contain a file called <code>pslab-firmware.hex</code>, so check the archive name before flashing.</p>
 <h2 id="connection-steps">Connection Steps<a class="headerlink" href="#connection-steps" title="Permanent link">&para;</a></h2>
 <p>Once your hardware is ready, follow these steps to establish a connection:</p>
 <ol>
@@ -1422,10 +1425,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
     
   </body>
