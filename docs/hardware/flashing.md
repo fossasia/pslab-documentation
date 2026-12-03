@@ -54,7 +54,7 @@ The following requirements need to be met to flash the firmware manually:
 4. Reset or power cycle the board.
 
 !!! info "Finding the Port Name"
-    Run `python -m serial.tools.list_ports -v` using the Python environment where you installed mcbootflash. If you're unsure which port belongs to PSLab, compare the list before and after connecting the board.
+    Run `python3 -m serial.tools.list_ports -v` on macOS or Linux, or `py -m serial.tools.list_ports -v` on Windows. If you installed mcbootflash in a virtual environment, activate it and run `python -m serial.tools.list_ports -v` instead. To identify the board's port, compare the list before and after connecting it.
 
     - **Windows:** Usually `COM3` or similar. Check the Device Manager under *Silicon Labs CP210x USB to UART Bridge*.
     - **Linux:** Usually `/dev/serial/by-id/usb-Silicon_Labs_CP2102N...`. The UUID part is unique for every board.
