@@ -19,13 +19,10 @@ The PSLab app is built to run anywhere you need it.
 
 ---
 
-## Desktop Driver Requirements
+## Desktop USB Serial Setup { #desktop-driver-requirements }
 
-When using the PSLab application on desktop operating systems (**Windows, macOS, and Linux**), the CP210x USB-to-UART Bridge Virtual COM Port (VCP) driver is required to enable USB serial communication with the device.
-
-!!! info "Download Drivers"
-    You can download and install the appropriate drivers for your specific operating system directly from the [Silicon Labs website](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers).
-
+- **Windows and macOS:** If the PSLab v6 serial port does not appear, check whether your operating system needs a [Silicon Labs CP210x USB-to-UART driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers).
+- **Linux:** The CP210x driver is part of the Linux kernel. If the app cannot access the USB serial device, check the [PSLab app’s Linux setup instructions](https://github.com/fossasia/pslab-app#linux) for the udev rules and serial-device permissions.
 
 ---
 
