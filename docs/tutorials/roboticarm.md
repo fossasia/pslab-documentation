@@ -65,6 +65,18 @@ The PSLab app supports importing servo movement timelines from a **CSV file**, a
 
 You can generate servo movement timelines using the `pslab-python` library and export them in CSV format for use in the PSLab app.
 
+The example uses the `RoboticArm` class from the current development version of
+`pslab-python`. The published `pslab` 4.0.1 package does not include this class.
+With Git installed, create and activate a fresh Python virtual environment,
+then install the development version before running the example:
+
+```bash
+python -m pip install git+https://github.com/fossasia/pslab-python.git
+```
+
+Use a fresh environment because both builds report version 4.0.1 and pip may
+keep an existing installation of the released package.
+
 Here's a minimal working example:
 
     from pslab import ScienceLab
