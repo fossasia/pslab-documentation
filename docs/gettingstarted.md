@@ -15,10 +15,10 @@ There are PSLab applications available for Android and iOS, as well as desktop v
 ## 2. Connecting the PSLab
 
 ### USB Connection
-Connecting to a PC requires a standard USB cable, or an OTG ("On the Go") cable if connecting to an Android mobile device. Depending on your PSLab hardware version, the device features a **micro-USB** or a **USB-C** connector. Ensure the other end of the cable matches your client device.
+Use a data-capable USB cable for a desktop connection. On Android, use a device and cable or adapter that support USB OTG ("On the Go"). Match the cable to the **micro-USB** or **USB-C** port on your PSLab board. If the desktop app cannot see the board, check the [USB serial setup](application/Readme.md#desktop-driver-requirements) for your operating system.
 
 ### Wi-Fi Connection (PSLab v6)
-If you are using **PSLab v6**, the device can also be connected wirelessly via Wi-Fi using an **ESP-01** chip. 
+The iOS app connects to **PSLab v6** over Wi-Fi using an **ESP-01** module. You can also use this connection on other supported platforms.
 
 !!! tip "Wireless Setup"
     To set up and connect your device over Wi-Fi, [click here](wifi-guide.md) to view the complete Wi-Fi configuration guide.
@@ -45,8 +45,8 @@ Follow these steps:
    
     > **Hint:** For most circuits, you would also connect a ground wire. There is no need to connect ground in this specific case, as it is already connected internally on the PSLab board.
 
-2. **Connect the device:** Plug the appropriate USB cable from the PSLab into your device (or connect via Wi-Fi).
-3. **Open the app:** Launch the PSLab application.
+2. **Connect the device:** Follow the USB or Wi-Fi instructions above for your platform.
+3. **Open the app:** Launch the PSLab application if it is not already open.
 4. **Set the Power Source:** 
     - Navigate to the **Power Source** instrument.
     - Set PV1 to a voltage of your choice (e.g., `3.3 V`).
