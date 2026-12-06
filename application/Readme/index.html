@@ -576,7 +576,7 @@
   <a href="#desktop-driver-requirements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Desktop Driver Requirements
+        Desktop USB Serial Setup
       
     </span>
   </a>
@@ -1332,7 +1332,7 @@
   <a href="#desktop-driver-requirements" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Desktop Driver Requirements
+        Desktop USB Serial Setup
       
     </span>
   </a>
@@ -1407,12 +1407,11 @@
 </tbody>
 </table>
 <hr />
-<h2 id="desktop-driver-requirements">Desktop Driver Requirements<a class="headerlink" href="#desktop-driver-requirements" title="Permanent link">&para;</a></h2>
-<p>When using the PSLab application on desktop operating systems (<strong>Windows, macOS, and Linux</strong>), the CP210x USB-to-UART Bridge Virtual COM Port (VCP) driver is required to enable USB serial communication with the device.</p>
-<div class="admonition info">
-<p class="admonition-title">Download Drivers</p>
-<p>You can download and install the appropriate drivers for your specific operating system directly from the <a href="https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers">Silicon Labs website</a>.</p>
-</div>
+<h2 id="desktop-driver-requirements">Desktop USB Serial Setup<a class="headerlink" href="#desktop-driver-requirements" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Windows and macOS:</strong> If the PSLab v6 serial port does not appear, check whether your operating system needs a <a href="https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers">Silicon Labs CP210x USB-to-UART driver</a>.</li>
+<li><strong>Linux:</strong> The CP210x driver is part of the Linux kernel. If the app cannot access the USB serial device, check the <a href="https://github.com/fossasia/pslab-app#linux">PSLab app’s Linux setup instructions</a> for the udev rules and serial-device permissions.</li>
+</ul>
 <hr />
 <h2 id="source-code">Source Code<a class="headerlink" href="#source-code" title="Permanent link">&para;</a></h2>
 <p>The PSLab application is fully open-source. The unified Flutter and Rust codebase is available on <a href="https://github.com/fossasia/pslab-app">GitHub</a>. </p>
