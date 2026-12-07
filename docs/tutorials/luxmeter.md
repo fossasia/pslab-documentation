@@ -11,21 +11,24 @@ A Lux Meter is a scientific instrument used to measure the intensity of light (i
 ![Lux Meter Instrument](../images/lux_image_1.jpg){ align="right" width="250" }
 
 ### Learning Objectives
-To measure and compare the intensity of different light sources using your device's built-in light sensor.
+To measure and compare the illuminance of different light sources.
 
 ### Materials Required
-- Your Phone or Computer
-- The **PSLab App** installed
+- A device with the **PSLab App** installed
+- Either an Android device with a built-in ambient light sensor, or a PSLab board with a BH1750 or TSL2561 light sensor
+
+Use the external sensor on desktop, on iOS, or when your Android device does not have an ambient light sensor.
 
 ### Procedure
 
-1. Open the **PSLab app**.
-2. Navigate to the **Instruments** section and select the **Lux Meter**.
-3. You will immediately see a graphical representation as well as a numerical readout of the current light intensity (lux).
-4. Bring your device near different light sources (e.g., a yellow incandescent bulb, a white LED, natural sunlight, or a monitor screen). 
+1. If using an external sensor, connect it to the PSLab board using the [I²C pins](sensors.md#2-digital-sensor-experiment-temperature-and-humidity), then connect the board to the app.
+2. In the **Instruments** section, open **Lux Meter**.
+3. Open the options menu and choose **Lux Meter Configurations**. Under **Active Sensor**, select **In-built Sensor** for the Android sensor, or select **BH1750** or **TSL2561** to match the sensor attached to the PSLab board.
+4. Return to the meter to view the graph and the current reading in lux.
+5. Bring the selected sensor near different light sources and compare the readings.
 
 !!! tip "Locating your Sensor"
-    On smartphones, the ambient light sensor is usually located on the front of the device, right next to the front-facing camera or the ear speaker. Make sure not to cover it with your hand!
+    On Android devices with an ambient light sensor, it is usually near the front-facing camera or earpiece. Keep it uncovered while measuring.
 
 <div style="clear: both;"></div>
 
@@ -41,6 +44,6 @@ To measure and compare the intensity of different light sources using your devic
 
 ### Conclusion
 
-The PSLab Lux Meter accurately utilizes your device's light sensor to provide real-time illuminance readings, allowing you to reliably compare the intensity of various light sources.
+Use readings from the same sensor to compare the illuminance of your light sources.
 
 <div style="clear: both;"></div>
