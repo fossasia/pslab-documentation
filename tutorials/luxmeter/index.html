@@ -1474,22 +1474,24 @@
 <h2 id="experiment-measuring-light-intensity">Experiment: Measuring Light Intensity<a class="headerlink" href="#experiment-measuring-light-intensity" title="Permanent link">&para;</a></h2>
 <p><img align="right" alt="Lux Meter Instrument" src="../../images/lux_image_1.jpg" width="250" /></p>
 <h3 id="learning-objectives">Learning Objectives<a class="headerlink" href="#learning-objectives" title="Permanent link">&para;</a></h3>
-<p>To measure and compare the intensity of different light sources using your device's built-in light sensor.</p>
+<p>To measure and compare the illuminance of different light sources.</p>
 <h3 id="materials-required">Materials Required<a class="headerlink" href="#materials-required" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Your Phone or Computer</li>
-<li>The <strong>PSLab App</strong> installed</li>
+<li>A device with the <strong>PSLab App</strong> installed</li>
+<li>Either an Android device with a built-in ambient light sensor, or a PSLab board with a BH1750 or TSL2561 light sensor</li>
 </ul>
+<p>Use the external sensor on desktop, on iOS, or when your Android device does not have an ambient light sensor.</p>
 <h3 id="procedure">Procedure<a class="headerlink" href="#procedure" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Open the <strong>PSLab app</strong>.</li>
-<li>Navigate to the <strong>Instruments</strong> section and select the <strong>Lux Meter</strong>.</li>
-<li>You will immediately see a graphical representation as well as a numerical readout of the current light intensity (lux).</li>
-<li>Bring your device near different light sources (e.g., a yellow incandescent bulb, a white LED, natural sunlight, or a monitor screen). </li>
+<li>If using an external sensor, connect it to the PSLab board using the <a href="../sensors/#2-digital-sensor-experiment-temperature-and-humidity">I²C pins</a>, then connect the board to the app.</li>
+<li>In the <strong>Instruments</strong> section, open <strong>Lux Meter</strong>.</li>
+<li>Open the options menu and choose <strong>Lux Meter Configurations</strong>. Under <strong>Active Sensor</strong>, select <strong>In-built Sensor</strong> for the Android sensor, or select <strong>BH1750</strong> or <strong>TSL2561</strong> to match the sensor attached to the PSLab board.</li>
+<li>Return to the meter to view the graph and the current reading in lux.</li>
+<li>Bring the selected sensor near different light sources and compare the readings.</li>
 </ol>
 <div class="admonition tip">
 <p class="admonition-title">Locating your Sensor</p>
-<p>On smartphones, the ambient light sensor is usually located on the front of the device, right next to the front-facing camera or the ear speaker. Make sure not to cover it with your hand!</p>
+<p>On Android devices with an ambient light sensor, it is usually near the front-facing camera or earpiece. Keep it uncovered while measuring.</p>
 </div>
 <div style="clear: both;"></div>
 
@@ -1502,7 +1504,7 @@
 <li>You can easily observe these dynamic changes in real-time on both the scrolling graph and the analog-style meter.</li>
 </ul>
 <h3 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link">&para;</a></h3>
-<p>The PSLab Lux Meter accurately utilizes your device's light sensor to provide real-time illuminance readings, allowing you to reliably compare the intensity of various light sources.</p>
+<p>Use readings from the same sensor to compare the illuminance of your light sources.</p>
 <div style="clear: both;"></div>
 
 
