@@ -26,9 +26,9 @@ You can use the oscilloscope to measure both analog and digital signals generate
 
 ---
 
-## Experiment: Measure Sound Intensity
+## Experiment: Compare Microphone Signals { #experiment-measure-sound-intensity }
 
-**Goal of the experiment:** To measure the intensity of sound produced using your device's built-in microphone.
+**Goal of the experiment:** Use your device's built-in microphone to compare the recorded signal amplitudes and identify the dominant frequencies of different sounds.
 
 ### Materials Required
 - Your Phone or Computer
@@ -49,11 +49,11 @@ You can use the oscilloscope to measure both analog and digital signals generate
     ![In-built Mic](../images/oscilloscope_active.png){ width="800" }
 
 5. Next, open the **Data Analysis** menu and select **Fourier Transforms**.
-6. Try recording different sounds (whistling, clapping, speaking) using the built-in record option.
+6. Record different sounds (whistling, clapping, speaking) using the built-in record option. Keep the same device and microphone position when comparing amplitudes.
 
 ### Observations
 
-On observing the recorded sound from the logs, you will notice a large displacement (amplitude) in the graph for loud sounds, and a smaller displacement for faint sounds. The frequency will change based on the pitch.
+Compare the size of the recorded waveforms in the time-domain plot. Then look for peaks in the Fourier plot. For a steady whistle, the strongest peak indicates its dominant frequency.
 
 **High Pitch**
 
@@ -64,4 +64,4 @@ On observing the recorded sound from the logs, you will notice a large displacem
 ![Low Pitch](../images/oscilloscope_low_pitch.jpg){ width="800" }
 
 ### Conclusion
-From the above experiment, we can conclude that the PSLab app's Oscilloscope can be reliably used to measure both the intensity and frequency characteristics of sound.
+The oscilloscope shows the amplitude and frequency content of the recorded microphone signal. Its amplitude can depend on the microphone and automatic gain, so this setup does not measure absolute sound intensity.
