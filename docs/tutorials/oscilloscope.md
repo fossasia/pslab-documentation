@@ -28,7 +28,7 @@ You can use the oscilloscope to measure both analog and digital signals generate
 
 ## Experiment: Compare Microphone Signals { #experiment-measure-sound-intensity }
 
-Use your device's built-in microphone to compare waveform amplitudes and explore the frequency peaks shown in the Fourier plot.
+Use your device's built-in microphone to compare displayed waveforms and explore peaks in the live Fourier plot.
 
 ### Materials Required
 - Your Phone or Computer
@@ -48,12 +48,14 @@ Use your device's built-in microphone to compare waveform amplitudes and explore
 
     ![In-built Mic](../images/oscilloscope_active.png){ width="800" }
 
-5. With **Fourier Transforms** turned off, record a few sounds using the built-in record option. Keep the same device and microphone position when comparing amplitudes. Stop the recording before switching views.
-6. Open **Data Analysis** and select **Fourier Transforms**. Repeat the sounds and save a separate recording of the spectrum. Playback shows the view that was recorded.
+5. With **Fourier Transforms** turned off, record a few sounds using the built-in record option. Keep the same device and microphone position. Stop the recording before switching views.
+6. Open **Data Analysis** and select **Fourier Transforms**. Repeat the sounds and observe the live spectrum. Use playback for the waveform recording. Playback does not restore Fourier mode and can label the horizontal axis of saved spectrum points as time.
 
 ### Observations
 
-Compare waveform amplitudes in the first recording and look for frequency peaks in the second. For the microphone, the app plots only every fourth FFT bin, so even a steady tone's dominant frequency can fall between the displayed bins. The tallest visible peak may differ from the strongest peak in the full spectrum.
+Compare the displayed waveforms. The app plots only every fourth microphone sample, so it can miss peaks and make a steady tone appear flat. The displayed amplitude is only a rough comparison of the recorded traces.
+
+Use the live Fourier plot to observe how the pattern changes between sounds. The app plots only every fourth FFT bin and scales the microphone plot's horizontal axis using the oscilloscope timebase rather than the microphone sampling rate. Use the plot to compare patterns, and avoid reading a tone's frequency from the axis or its tallest peak.
 
 **High Pitch**
 
@@ -64,4 +66,4 @@ Compare waveform amplitudes in the first recording and look for frequency peaks 
 ![Low Pitch](../images/oscilloscope_low_pitch.jpg){ width="800" }
 
 ### Conclusion
-The oscilloscope shows the amplitude and frequency content of the recorded microphone signal. Its amplitude can depend on the microphone and automatic gain, so this setup does not measure absolute sound intensity.
+The oscilloscope lets you compare displayed microphone waveforms and spectrum patterns qualitatively. Microphone gain can also affect the displayed amplitude. This setup does not measure absolute sound intensity or give a reliable tone frequency from the Fourier plot.
