@@ -15,9 +15,9 @@ To measure and compare the illuminance of different light sources.
 
 ### Materials Required
 - A device with the **PSLab App** installed
-- Either an Android device with a built-in ambient light sensor, or a PSLab board with a BH1750 or TSL2561 light sensor
+- Either an Android device with a built-in ambient light sensor, or an Android or desktop device connected by USB to a PSLab board with a BH1750 or TSL2561 light sensor
 
-Use the external sensor on desktop, on iOS, or when your Android device does not have an ambient light sensor. On iOS, connect a PSLab v6 with an ESP-01 module using the [Wi-Fi setup guide](../wifi-guide.md).
+This tutorial covers the built-in Android sensor and the USB setup. The iOS app uses a [Wi-Fi connection](../gettingstarted.md#wi-fi-connection-pslab-v6), and the [flashing guide](../hardware/flashing.md#pslab-v6) lists sensor limitations for that firmware.
 
 ### Procedure
 
