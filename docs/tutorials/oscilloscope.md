@@ -28,7 +28,7 @@ You can use the oscilloscope to measure both analog and digital signals generate
 
 ## Experiment: Compare Microphone Signals { #experiment-measure-sound-intensity }
 
-**Goal of the experiment:** Use your device's built-in microphone to compare the recorded signal amplitudes and identify the dominant frequencies of different sounds.
+Use your device's built-in microphone to compare waveform amplitudes and explore the frequency peaks shown in the Fourier plot.
 
 ### Materials Required
 - Your Phone or Computer
@@ -48,12 +48,12 @@ You can use the oscilloscope to measure both analog and digital signals generate
 
     ![In-built Mic](../images/oscilloscope_active.png){ width="800" }
 
-5. Next, open the **Data Analysis** menu and select **Fourier Transforms**.
-6. Record different sounds (whistling, clapping, speaking) using the built-in record option. Keep the same device and microphone position when comparing amplitudes.
+5. With **Fourier Transforms** turned off, record a few sounds using the built-in record option. Keep the same device and microphone position when comparing amplitudes. Stop the recording before switching views.
+6. Open **Data Analysis** and select **Fourier Transforms**. Repeat the sounds and save a separate recording of the spectrum. Playback shows the view that was recorded.
 
 ### Observations
 
-Compare the size of the recorded waveforms in the time-domain plot. Then look for peaks in the Fourier plot. For a steady whistle, the strongest peak indicates its dominant frequency.
+Compare waveform amplitudes in the first recording and look for frequency peaks in the second. For the microphone, the app plots only every fourth FFT bin, so even a steady tone's dominant frequency can fall between the displayed bins. The tallest visible peak may differ from the strongest peak in the full spectrum.
 
 **High Pitch**
 
