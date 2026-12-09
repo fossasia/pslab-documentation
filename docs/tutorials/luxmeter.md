@@ -15,9 +15,9 @@ To measure and compare the illuminance of different light sources.
 
 ### Materials Required
 - A device with the **PSLab App** installed
-- Either an Android device with a built-in ambient light sensor, or a PSLab board with a BH1750 or TSL2561 light sensor
+- Either an Android device with a built-in ambient light sensor, or an Android or desktop device connected by USB to a PSLab board with a BH1750 or TSL2561 light sensor
 
-Use the external sensor on desktop, on iOS, or when your Android device does not have an ambient light sensor.
+This tutorial covers the built-in Android sensor and the USB setup. The iOS app uses a [Wi-Fi connection](../gettingstarted.md#wi-fi-connection-pslab-v6), and the [flashing guide](../hardware/flashing.md#pslab-v6) lists sensor limitations for that firmware.
 
 ### Procedure
 
@@ -38,7 +38,7 @@ Use the external sensor on desktop, on iOS, or when your Android device does not
 
 ![Lux Meter Readings](../images/luxmeter.jpg){ align="right" width="250" }
 
-- As you move the device closer to a light source, the lux reading will increase sharply.
+- As you move the selected light sensor closer to a light source, the lux reading should increase.
 - Different types of light bulbs (even of the same perceived brightness) may produce distinctly different lux values.
 - You can easily observe these dynamic changes in real-time on both the scrolling graph and the analog-style meter.
 
