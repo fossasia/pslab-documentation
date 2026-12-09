@@ -11,7 +11,7 @@
 
 ### Required Components
 
-![Picture of Components](https://via.placeholder.com/512?text=Picture%20Of%20Components)
+![Picture of Components](../images/placeholder-picture-of-components-512x512.png)
 
 |   | Component Name | Amount Needed |
 |---|----------------|---------------|
@@ -29,11 +29,11 @@ Oscilloscope, Multimeter, Logic Analyzer
 
 #### Circuit Diagram
 
-![Circuit Diagram](https://via.placeholder.com/1024x512?text=Circuit+Diagram)
+![Circuit Diagram](../images/placeholder-circuit-diagram-1024x512.png)
 
 #### Breadboard Diagram
 
-![Breadboard Diagram](https://via.placeholder.com/1024x512?text=Breadboard+Diagram)
+![Breadboard Diagram](../images/placeholder-breadboard-diagram-1024x512.png)
 
 ### Step-By-Step Tutorial
 
@@ -46,7 +46,7 @@ Oscilloscope, Multimeter, Logic Analyzer
 
 ### Expected Result
 
-![Expected Result](https://via.placeholder.com/1024x512?text=Expected+Result)
+![Expected Result](../images/placeholder-expected-result-1024x512.png)
 
 ### What to observe
 
