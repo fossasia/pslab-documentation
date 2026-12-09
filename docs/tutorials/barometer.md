@@ -16,15 +16,15 @@ A barometer has widespread use in various physical sciences like physics and ast
 ## Digital Barometer in PSLab
 
 ### Materials Required
-- Your Phone or Computer
-- The **PSLab App** installed
+- The **PSLab App** installed on a phone with a built-in barometer, or on a desktop computer or Android device that can connect to a PSLab board over USB.
+- For the external setup, a PSLab board and a **BMP180** pressure sensor.
 
 ### Procedure
 
-1. Open the **PSLab app** on your device.
-2. Navigate to the **Instruments** page and scroll down until you reach the **Barometer** option.
-3. Tap on the instrument to open it.
-4. The app will immediately begin reading the atmospheric pressure using your device's built-in barometer sensor (if available) or an external connected sensor.
-5. You can view the data dynamically plotted on the graph and use it for altitude tracking or weather predictions.
+1. For the external setup, connect the BMP180 to the PSLab board's [I²C pins](sensors.md#2-digital-sensor-experiment-temperature-and-humidity), then [connect the board over USB](../gettingstarted.md#usb-connection).
+2. In the app, open **Instruments** → **Barometer**.
+3. In the Barometer options menu, open **Barometer Configurations** and find **Active Sensor**.
+4. Select **In-built Sensor** for a phone's built-in barometer. For the sensor connected to the PSLab board, select **BMP180**. The app uses the built-in setting by default.
+5. Return to the Barometer screen to see the pressure graph update.
 
 <div style="clear: both;"></div>
