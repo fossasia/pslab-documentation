@@ -2,7 +2,10 @@
 
 ## What is a Sound Meter?
 
-A Sound Meter (or decibel meter) is an instrument used to measure environmental noise and audio levels. It quantifies the acoustic pressure of sound waves and represents the intensity in decibels (dB).
+The PSLab app estimates sound levels from the device's microphone and shows the result in decibels (dB).
+
+!!! note "Comparing readings"
+    The app adds a fixed offset to the microphone signal level. The displayed value is an estimate rather than a calibrated sound pressure level. For comparisons, use the same microphone and keep its position and input gain unchanged.
 
 ---
 
@@ -11,7 +14,7 @@ A Sound Meter (or decibel meter) is an instrument used to measure environmental 
 ![Sound Meter](../images/soundmeter.jpg){ align="right" width="200" }
 
 ### Learning Objectives
-To measure and observe changes in environmental sound intensity using your device's built-in microphone.
+To compare changes in sound level using your device's microphone.
 
 ### Materials Required
 - Your Phone or Computer
@@ -21,8 +24,8 @@ To measure and observe changes in environmental sound intensity using your devic
 
 1. Open the **PSLab app**.
 2. Navigate to the **Instruments** section and select the **Sound Meter**.
-3. You will see a real-time graphical representation of the ambient sound levels.
-4. Try speaking softly, clapping your hands, or moving to a noisy environment to see how the graph reacts to different audio intensities.
+3. Allow microphone access if prompted. The graph shows the estimated sound level over time.
+4. With the device in the same position, speak softly and then more loudly. Compare how the graph changes.
 
 !!! tip "Microphone Location"
     Ensure that you do not accidentally cover the primary microphone on your device (usually located at the very bottom edge of your phone) while running this experiment.
