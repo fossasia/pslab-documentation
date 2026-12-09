@@ -54,8 +54,10 @@ Follow these steps:
     - Click the back arrow in the top left corner.
     - Open the **Multimeter** instrument.
     - In the Voltage section, select **CH1**.
-6. **Verify the reading:** Observe the voltage output. It should exactly match the voltage you set (e.g., `3.3 V`).
-7. **Experiment:** Go back and repeat steps 4 through 6 with a different voltage to see it change in real-time.
+6. **Verify the reading:** CH1 should read close to the voltage you set (e.g., `3.3 V`). A small difference is normal because PV1 generates the voltage and CH1 measures it separately.
+7. **Try a second voltage:** Repeat steps 4 through 6 with a different PV1 setting. The CH1 reading should move in the same direction as the setting.
+
+If the reading stays unchanged or is far from the setting, confirm the wire connects **PV1** to **CH1**, then check that **CH1** is selected under Voltage in the [Multimeter](tutorials/multimeter.md).
 
 ---
 
