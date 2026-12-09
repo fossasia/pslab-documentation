@@ -26,9 +26,9 @@ You can use the oscilloscope to measure both analog and digital signals generate
 
 ---
 
-## Experiment: Measure Sound Intensity
+## Experiment: Compare Microphone Signals { #experiment-measure-sound-intensity }
 
-**Goal of the experiment:** To measure the intensity of sound produced using your device's built-in microphone.
+Use your device's built-in microphone to compare displayed waveforms and explore peaks in the live Fourier plot.
 
 ### Materials Required
 - Your Phone or Computer
@@ -48,12 +48,14 @@ You can use the oscilloscope to measure both analog and digital signals generate
 
     ![In-built Mic](../images/oscilloscope_active.png){ width="800" }
 
-5. Next, open the **Data Analysis** menu and select **Fourier Transforms**.
-6. Try recording different sounds (whistling, clapping, speaking) using the built-in record option.
+5. With **Fourier Transforms** turned off, record a few sounds using the built-in record option. Keep the same device and microphone position. Stop the recording before switching views.
+6. Open **Data Analysis** and select **Fourier Transforms**. Repeat the sounds and observe the live spectrum. Use playback for the waveform recording. Playback does not restore Fourier mode and can label the horizontal axis of saved spectrum points as time.
 
 ### Observations
 
-On observing the recorded sound from the logs, you will notice a large displacement (amplitude) in the graph for loud sounds, and a smaller displacement for faint sounds. The frequency will change based on the pitch.
+Compare the displayed waveforms. The app plots only every fourth microphone sample, so it can miss peaks and make a steady tone appear flat. The displayed amplitude is only a rough comparison of the recorded traces.
+
+Use the live Fourier plot to observe how the pattern changes between sounds. The app plots only every fourth FFT bin and scales the microphone plot's horizontal axis using the oscilloscope timebase rather than the microphone sampling rate. Use the plot to compare patterns, and avoid reading a tone's frequency from the axis or its tallest peak.
 
 **High Pitch**
 
@@ -64,4 +66,4 @@ On observing the recorded sound from the logs, you will notice a large displacem
 ![Low Pitch](../images/oscilloscope_low_pitch.jpg){ width="800" }
 
 ### Conclusion
-From the above experiment, we can conclude that the PSLab app's Oscilloscope can be reliably used to measure both the intensity and frequency characteristics of sound.
+The oscilloscope lets you compare displayed microphone waveforms and spectrum patterns qualitatively. Microphone gain can also affect the displayed amplitude. This setup does not measure absolute sound intensity or give a reliable tone frequency from the Fourier plot.
