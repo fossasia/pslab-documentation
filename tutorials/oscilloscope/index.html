@@ -778,12 +778,12 @@
   <a href="#experiment-measure-sound-intensity" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Experiment: Measure Sound Intensity
+        Experiment: Compare Microphone Signals
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Experiment: Measure Sound Intensity">
+    <nav class="md-nav" aria-label="Experiment: Compare Microphone Signals">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1371,12 +1371,12 @@
   <a href="#experiment-measure-sound-intensity" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Experiment: Measure Sound Intensity
+        Experiment: Compare Microphone Signals
       
     </span>
   </a>
   
-    <nav class="md-nav" aria-label="Experiment: Measure Sound Intensity">
+    <nav class="md-nav" aria-label="Experiment: Compare Microphone Signals">
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
@@ -1467,8 +1467,8 @@
 <li><strong>Record Data:</strong> Use the record button to capture the currently generated waves, store the data in a CSV file, and play it back at will.</li>
 </ol>
 <hr />
-<h2 id="experiment-measure-sound-intensity">Experiment: Measure Sound Intensity<a class="headerlink" href="#experiment-measure-sound-intensity" title="Permanent link">&para;</a></h2>
-<p><strong>Goal of the experiment:</strong> To measure the intensity of sound produced using your device's built-in microphone.</p>
+<h2 id="experiment-measure-sound-intensity">Experiment: Compare Microphone Signals<a class="headerlink" href="#experiment-measure-sound-intensity" title="Permanent link">&para;</a></h2>
+<p>Use your device's built-in microphone to compare displayed waveforms and explore peaks in the live Fourier plot.</p>
 <h3 id="materials-required">Materials Required<a class="headerlink" href="#materials-required" title="Permanent link">&para;</a></h3>
 <ul>
 <li>Your Phone or Computer</li>
@@ -1494,18 +1494,19 @@
 <p><img alt="In-built Mic" src="../../images/oscilloscope_active.png" width="800" /></p>
 </li>
 <li>
-<p>Next, open the <strong>Data Analysis</strong> menu and select <strong>Fourier Transforms</strong>.</p>
+<p>With <strong>Fourier Transforms</strong> turned off, record a few sounds using the built-in record option. Keep the same device and microphone position. Stop the recording before switching views.</p>
 </li>
-<li>Try recording different sounds (whistling, clapping, speaking) using the built-in record option.</li>
+<li>Open <strong>Data Analysis</strong> and select <strong>Fourier Transforms</strong>. Repeat the sounds and observe the live spectrum. Use playback for the waveform recording. Playback does not restore Fourier mode and can label the horizontal axis of saved spectrum points as time.</li>
 </ol>
 <h3 id="observations">Observations<a class="headerlink" href="#observations" title="Permanent link">&para;</a></h3>
-<p>On observing the recorded sound from the logs, you will notice a large displacement (amplitude) in the graph for loud sounds, and a smaller displacement for faint sounds. The frequency will change based on the pitch.</p>
+<p>Compare the displayed waveforms. The app plots only every fourth microphone sample, so it can miss peaks and make a steady tone appear flat. The displayed amplitude is only a rough comparison of the recorded traces.</p>
+<p>Use the live Fourier plot to observe how the pattern changes between sounds. The app plots only every fourth FFT bin and scales the microphone plot's horizontal axis using the oscilloscope timebase rather than the microphone sampling rate. Use the plot to compare patterns, and avoid reading a tone's frequency from the axis or its tallest peak.</p>
 <p><strong>High Pitch</strong></p>
 <p><img alt="High Pitch" src="../../images/oscilloscope_high_pitch.jpg" width="800" /></p>
 <p><strong>Low Pitch</strong></p>
 <p><img alt="Low Pitch" src="../../images/oscilloscope_low_pitch.jpg" width="800" /></p>
 <h3 id="conclusion">Conclusion<a class="headerlink" href="#conclusion" title="Permanent link">&para;</a></h3>
-<p>From the above experiment, we can conclude that the PSLab app's Oscilloscope can be reliably used to measure both the intensity and frequency characteristics of sound.</p>
+<p>The oscilloscope lets you compare displayed microphone waveforms and spectrum patterns qualitatively. Microphone gain can also affect the displayed amplitude. This setup does not measure absolute sound intensity or give a reliable tone frequency from the Fourier plot.</p>
 
 
 
