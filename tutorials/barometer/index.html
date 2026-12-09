@@ -1435,16 +1435,16 @@
 <h2 id="digital-barometer-in-pslab">Digital Barometer in PSLab<a class="headerlink" href="#digital-barometer-in-pslab" title="Permanent link">&para;</a></h2>
 <h3 id="materials-required">Materials Required<a class="headerlink" href="#materials-required" title="Permanent link">&para;</a></h3>
 <ul>
-<li>Your Phone or Computer</li>
-<li>The <strong>PSLab App</strong> installed</li>
+<li>The <strong>PSLab App</strong> installed on a phone with a built-in barometer, or on a desktop computer or Android device that can connect to a PSLab board over USB.</li>
+<li>For the external setup, a PSLab board and a <strong>BMP180</strong> pressure sensor.</li>
 </ul>
 <h3 id="procedure">Procedure<a class="headerlink" href="#procedure" title="Permanent link">&para;</a></h3>
 <ol>
-<li>Open the <strong>PSLab app</strong> on your device.</li>
-<li>Navigate to the <strong>Instruments</strong> page and scroll down until you reach the <strong>Barometer</strong> option.</li>
-<li>Tap on the instrument to open it.</li>
-<li>The app will immediately begin reading the atmospheric pressure using your device's built-in barometer sensor (if available) or an external connected sensor.</li>
-<li>You can view the data dynamically plotted on the graph and use it for altitude tracking or weather predictions.</li>
+<li>For the external setup, connect the BMP180 to the PSLab board's <a href="../sensors/#2-digital-sensor-experiment-temperature-and-humidity">I²C pins</a>, then <a href="../../gettingstarted/#usb-connection">connect the board over USB</a>.</li>
+<li>In the app, open <strong>Instruments</strong> → <strong>Barometer</strong>.</li>
+<li>In the Barometer options menu, open <strong>Barometer Configurations</strong> and find <strong>Active Sensor</strong>.</li>
+<li>Select <strong>In-built Sensor</strong> for a phone's built-in barometer. For the sensor connected to the PSLab board, select <strong>BMP180</strong>. The app uses the built-in setting by default.</li>
+<li>Return to the Barometer screen to see the pressure graph update.</li>
 </ol>
 <div style="clear: both;"></div>
 
