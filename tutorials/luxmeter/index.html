@@ -1478,9 +1478,9 @@
 <h3 id="materials-required">Materials Required<a class="headerlink" href="#materials-required" title="Permanent link">&para;</a></h3>
 <ul>
 <li>A device with the <strong>PSLab App</strong> installed</li>
-<li>Either an Android device with a built-in ambient light sensor, or a PSLab board with a BH1750 or TSL2561 light sensor</li>
+<li>Either an Android device with a built-in ambient light sensor, or an Android or desktop device connected by USB to a PSLab board with a BH1750 or TSL2561 light sensor</li>
 </ul>
-<p>Use the external sensor on desktop, on iOS, or when your Android device does not have an ambient light sensor.</p>
+<p>This tutorial covers the built-in Android sensor and the USB setup. The iOS app uses a <a href="../../gettingstarted/#wi-fi-connection-pslab-v6">Wi-Fi connection</a>, and the <a href="../../hardware/flashing/#pslab-v6">flashing guide</a> lists sensor limitations for that firmware.</p>
 <h3 id="procedure">Procedure<a class="headerlink" href="#procedure" title="Permanent link">&para;</a></h3>
 <ol>
 <li>If using an external sensor, connect it to the PSLab board using the <a href="../sensors/#2-digital-sensor-experiment-temperature-and-humidity">I²C pins</a>, then connect the board to the app.</li>
@@ -1499,7 +1499,7 @@
 <h3 id="observations">Observations<a class="headerlink" href="#observations" title="Permanent link">&para;</a></h3>
 <p><img align="right" alt="Lux Meter Readings" src="../../images/luxmeter.jpg" width="250" /></p>
 <ul>
-<li>As you move the device closer to a light source, the lux reading will increase sharply.</li>
+<li>As you move the selected light sensor closer to a light source, the lux reading should increase.</li>
 <li>Different types of light bulbs (even of the same perceived brightness) may produce distinctly different lux values.</li>
 <li>You can easily observe these dynamic changes in real-time on both the scrolling graph and the analog-style meter.</li>
 </ul>
