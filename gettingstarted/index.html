@@ -1511,9 +1511,10 @@
 <li>In the Voltage section, select <strong>CH1</strong>.</li>
 </ul>
 </li>
-<li><strong>Verify the reading:</strong> Observe the voltage output. It should exactly match the voltage you set (e.g., <code>3.3 V</code>).</li>
-<li><strong>Experiment:</strong> Go back and repeat steps 4 through 6 with a different voltage to see it change in real-time.</li>
+<li><strong>Verify the reading:</strong> CH1 should read close to the voltage you set (e.g., <code>3.3 V</code>). A small difference is normal because PV1 generates the voltage and CH1 measures it separately.</li>
+<li><strong>Try a second voltage:</strong> Repeat steps 4 through 6 with a different PV1 setting. The CH1 reading should move in the same direction as the setting.</li>
 </ol>
+<p>If the reading stays unchanged or is far from the setting, confirm the wire connects <strong>PV1</strong> to <strong>CH1</strong>, then check that <strong>CH1</strong> is selected under Voltage in the <a href="../tutorials/multimeter/">Multimeter</a>.</p>
 <hr />
 <p>🎉 <strong>Congratulations!</strong> You have successfully verified that both your software and hardware are working correctly.</p>
 <p>If something went wrong, verify that the cables are securely connected, unplug and replug the PSLab, and restart the application before trying again. For any further help, feel free to reach out via our <a href="https://gitter.im/fossasia/pslab">Gitter Chat</a>.</p>
