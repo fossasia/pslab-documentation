@@ -16,14 +16,14 @@ The Logic Analyzer records transitions between HIGH and LOW on the digital input
 
 The Logic Analyzer is built directly into the PSLab hardware and is fully accessible via the PSLab app across all supported platforms.
 
-1. **Connect the Pins:** Connect the digital signals you wish to analyze to the Logic Analyzer pins (`LA1`, `LA2`, `LA3`, `LA4`) on the PSLab board. Ensure you also connect the ground of your circuit to a `GND` pin on the PSLab.
+1. **Connect the Pins:** Check the input limits below before wiring. Connect the signals to the Logic Analyzer pins (`LA1`, `LA2`, `LA3`, `LA4`) and connect the circuit ground to a `GND` pin on the PSLab.
 2. **Open the Instrument:** Launch the PSLab app and select the **Logic Analyzer** instrument from the home screen.
 3. **Configure Channels:** Choose the channel count, then select the inputs and an edge mode for each channel. Choose **Every Edge** to see both rising and falling transitions.
 4. **Analyze:** Press **Analyze** to capture and plot the signals. Pan or zoom to inspect the timing diagram.
-5. **Measure Timing:** Select an edge on the waveform to read its timestamp. Compare timestamps to measure an interval between edges.
+5. **Measure Timing:** Zoom in and use the **Time (µs)** axis at the top of the plot to estimate the time of each edge. Subtract the two times to estimate the interval.
 
 !!! tip "Serial Bus Timing"
-    Use the timing diagram to compare clock and data transitions. The app displays digital waveforms and timestamps. Use a separate protocol decoder to read I2C, SPI, or UART messages.
+    Use the timing diagram to compare clock and data transitions. The app plots digital waveforms against time. Use a separate protocol decoder to read I2C, SPI, or UART messages.
 
 ---
 
@@ -34,7 +34,7 @@ The Logic Analyzer is built directly into the PSLab hardware and is fully access
 
 ## Specifications
 - **Channels:** The PSLab board supports up to four channels for simultaneous measurement.
-- **Input Limits:** Check the limits for your hardware before connecting an input.
+- **Input Limits:** Confirm the digital input limits for your board revision before connecting a signal. The [PSLab v6 pinout](https://github.com/fossasia/pslab-hardware/blob/pslab-v6/docs/pin_layouts/PSLab_Pin_Layout.pdf) identifies the logic input pins. If the limits are unclear, ask your board supplier or [PSLab support](https://pslab.io/support/) before connecting.
 
 ---
 
