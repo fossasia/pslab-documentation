@@ -8,7 +8,7 @@ A logic analyzer is an electronic instrument that captures and displays multiple
 ---
 
 ## Working Principle
-It works by sampling the digital inputs at a very high rate relative to the system being measured. It compares the sampled voltages against a user-defined threshold to determine if the signal is logic HIGH or LOW. These digital states are stored in memory and then displayed as a timing diagram.
+The Logic Analyzer records transitions between HIGH and LOW on the digital inputs. The app plots those transitions over time so you can compare when edges occur on different channels.
 
 ---
 
@@ -18,12 +18,12 @@ The Logic Analyzer is built directly into the PSLab hardware and is fully access
 
 1. **Connect the Pins:** Connect the digital signals you wish to analyze to the Logic Analyzer pins (`LA1`, `LA2`, `LA3`, `LA4`) on the PSLab board. Ensure you also connect the ground of your circuit to a `GND` pin on the PSLab.
 2. **Open the Instrument:** Launch the PSLab app and select the **Logic Analyzer** instrument from the home screen.
-3. **Configure Channels:** Select which specific channels you want to actively monitor.
-4. **Set Trigger:** Configure a trigger condition (e.g., a rising edge on `LA1`) so the analyzer knows exactly when to start capturing the data stream.
-5. **Analyze:** Capture the data and use the intuitive interface to pan and zoom through the timing diagram to verify your digital signals.
+3. **Configure Channels:** Choose the channel count, then select the inputs and an edge mode for each channel. Choose **Every Edge** to see both rising and falling transitions.
+4. **Analyze:** Press **Analyze** to capture and plot the signals. Pan or zoom to inspect the timing diagram.
+5. **Measure Timing:** Select an edge on the waveform to read its timestamp. Compare timestamps to measure an interval between edges.
 
-!!! tip "Protocol Decoding"
-    The Logic Analyzer helps you decode standard serial communication buses (like I2C, SPI, and UART) directly from the captured digital waveforms.
+!!! tip "Serial Bus Timing"
+    Use the timing diagram to compare clock and data transitions. The app displays digital waveforms and timestamps. Use a separate protocol decoder to read I2C, SPI, or UART messages.
 
 ---
 
@@ -33,9 +33,8 @@ The Logic Analyzer is built directly into the PSLab hardware and is fully access
 - Analyzing state machine transitions in microcontrollers or FPGAs.
 
 ## Specifications
-- **Channels:** Supports 4 channels for simultaneous, high-speed measurement.
-- **Protocol Support:** Built-in tools for analyzing standard serial buses.
-- **Input Voltage Range:** Defined by the standard logic levels of the device under test (e.g., 3.3V, 5V).
+- **Channels:** The PSLab board supports up to four channels for simultaneous measurement.
+- **Input Limits:** Check the limits for your hardware before connecting an input.
 
 ---
 
