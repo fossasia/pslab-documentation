@@ -14,17 +14,17 @@ To successfully connect an external I2C OLED display to the PSLab and render bas
 ### Materials Required
 - Your Phone or Computer
 - The **PSLab App** installed
-- An I2C OLED Display (e.g., SSD1306 0.96")
+- A 3.3 V-compatible I2C OLED display at address `0x3C`. The app supports **SH1106 128x64**, **SSD1306 128x64**, and **SSD1306 128x32**.
 - Connecting jumper wires
 
 ### Procedure
 
-1. **Connect the Pins:** Connect the `VCC` and `GND` pins of the OLED to the respective power pins on the PSLab. Connect the `SDA` (Data) and `SCL` (Clock) pins of the OLED directly to the I2C pins on the PSLab board.
-2. Open the **PSLab app**.
-3. Navigate to the **Instruments** section and open the **OLED Display** control interface.
-4. The app will automatically initialize communication over the I2C bus.
-5. Use the text input field in the app to type a message and press "Send to Display".
-6. The text should render instantly on your external OLED screen.
+1. **Connect the Pins:** Match the OLED module's VCC, GND, SDA, and SCL pins to 3.3 V, GND, SDA, and SCL on the PSLab board's I2C header.
+2. Connect the PSLab board to the app and open **OLED Display**.
+3. Choose the controller and resolution that match your module from the display menu below the canvas. The app defaults to **SH1106 128x64**, so select the appropriate **SSD1306** option if you use that controller.
+4. Enter a short message in the **Type and press send...** field. With **Live Render** on, the connected display updates as you type. Use the **Send** icon in the field to keep the text on the canvas. With **Live Render** off, use **Send** to update the display.
+
+If the display stays blank, check the four connections, the module's I2C address, and the controller and resolution selected in the app.
 
 
 <div style="clear: both;"></div>
