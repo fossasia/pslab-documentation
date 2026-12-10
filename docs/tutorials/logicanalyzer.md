@@ -34,7 +34,7 @@ The Logic Analyzer is built directly into the PSLab hardware and is fully access
 
 ## Specifications
 - **Channels:** The PSLab board supports up to four channels for simultaneous measurement.
-- **Input Limits:** Confirm the digital input limits for your board revision before connecting a signal. The [PSLab v6 pinout](https://github.com/fossasia/pslab-hardware/blob/pslab-v6/docs/pin_layouts/PSLab_Pin_Layout.pdf) identifies the logic input pins. If the limits are unclear, ask your board supplier or [PSLab support](https://pslab.io/support/) before connecting.
+- **Input Limits:** Confirm the digital input limits for your board revision before connecting a signal. Use the labels printed on the back of your board to identify the logic input pins. If the limits are unclear, ask your board supplier or [PSLab support](https://pslab.io/support/) before connecting.
 
 ---
 
