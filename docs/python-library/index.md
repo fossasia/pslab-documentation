@@ -22,11 +22,17 @@ The library is fully open-source and actively maintained by the community. You c
 
 ---
 
-## 🔌 Desktop Driver Requirements
+## 🔌 Desktop USB Serial Setup { #desktop-driver-requirements }
 
-The PSLab device utilizes a **CP2102N USB serial adapter** to communicate with your PC. 
+Use a data-capable USB cable and check that your operating system detects the
+board. PSLab v5 uses USB ID `04d8:00df` and PSLab v6 uses `10c4:ea60`.
 
-!!! note "USB Driver Installation"
-    If your operating system (especially older versions of Windows) does not automatically recognize the connected device, you may need to manually install the USB-to-UART drivers.
-    
-    You can download the official drivers directly from the [Silicon Labs website](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers).
+- **Windows and macOS:** If the serial port for a PSLab v6 does not appear,
+  check whether your system needs the
+  [Silicon Labs CP210x driver](https://www.silabs.com/software-and-tools/usb-to-uart-bridge-vcp-drivers).
+  The CP210x driver applies to v6 hardware.
+- **Linux:** If the board appears but the Python library reports a permission
+  error, check your account's access to the serial device. The library checks
+  for membership in `dialout` (common on Debian-based systems) or `uucp`
+  (common on Arch Linux), or for the `99-pslab.rules` udev file. After a group
+  change, sign out and back in before trying again.
