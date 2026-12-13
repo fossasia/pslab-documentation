@@ -22,7 +22,7 @@ The library is fully open-source and actively maintained by the community. You c
 
 ---
 
-## 🔌 Desktop USB Serial Setup
+## 🔌 Desktop USB Serial Setup { #desktop-driver-requirements }
 
 Use a data-capable USB cable and check that your operating system detects the
 board. PSLab v5 uses USB ID `04d8:00df` and PSLab v6 uses `10c4:ea60`.
