@@ -55,7 +55,8 @@ To power an LED using the PSLab inbuilt power supply.
    LED's anode (long leg), then connect the cathode (short leg) to **GND**.
 3. Slowly raise PV2 toward `3.3 V` until the LED lights. If it does not light,
    return PV2 to `0 V` and check the wiring and LED polarity.
-4. Set PV2 back to `0 V` before disconnecting the circuit.
+4. Whenever you stop or abandon the experiment, set PV2 back to `0 V` before
+   closing the app or disconnecting the circuit.
 
 ### Observations
 - The LED starts to glow as the voltage rises.
