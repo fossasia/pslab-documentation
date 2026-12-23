@@ -6,6 +6,16 @@ A compass is an instrument used for navigation and orientation that shows direct
 
 ---
 
+## Choose the Sensor Source
+
+Open the Compass settings and find **Sensor Source**. Select **In-built
+Sensor** to use the phone's magnetometer. This is the default and requires a
+phone with a magnetometer. No PSLab board is needed in this mode.
+
+To use an external magnetometer, connect an HMC5883L to the PSLab I²C bus,
+connect the PSLab board to the app, and select **HMC5883L**. If the board or
+sensor is unavailable, switch back to **In-built Sensor** on a compatible phone.
+
 ## Experiment 1: Basic Navigation
 
 ### Goal
@@ -19,7 +29,7 @@ To determine the geographic direction of a place using the PSLab app.
 
 1. Open the **PSLab app**.
 2. Select the **Compass** instrument.
-3. Once the compass opens, rotate your device 360 degrees a few times in a figure-eight motion in order to properly calibrate the internal magnetometer.
+3. Select **In-built Sensor**. Move the phone in a figure-eight motion if its compass readings need calibration.
 4. Now, rotate your device to face any cardinal direction.
 
 ### Observations
