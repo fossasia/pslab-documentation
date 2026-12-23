@@ -68,7 +68,7 @@ PSLab - [https://pslab.io](https://pslab.io)
 * [Morbi a quam et ex pretium lobortis.](#troubleshoot_2)
 * [Mauris lacinia neque nec interdum feugiat.](#troubleshoot_3)
 
-##### Suspendisse cursus sem vitae risus mollis laoreet.
+##### Suspendisse cursus sem vitae risus mollis laoreet. {#troubleshoot_1}
 
 1. Nulla condimentum mi eu ullamcorper lobortis.
 2. In nec urna tristique, efficitur justo non, pellentesque velit.
@@ -78,7 +78,7 @@ PSLab - [https://pslab.io](https://pslab.io)
 
 ###### [Back to troubleshoot](#troubleshoot)
 
-##### Morbi a quam et ex pretium lobortis.
+##### Morbi a quam et ex pretium lobortis. {#troubleshoot_2}
 
 1. Nulla condimentum mi eu ullamcorper lobortis.
 2. In nec urna tristique, efficitur justo non, pellentesque velit.
@@ -88,7 +88,7 @@ PSLab - [https://pslab.io](https://pslab.io)
 
 ###### [Back to troubleshoot](#troubleshoot)
 
-##### Mauris lacinia neque nec interdum feugiat.
+##### Mauris lacinia neque nec interdum feugiat. {#troubleshoot_3}
 
 1. Nulla condimentum mi eu ullamcorper lobortis.
 2. In nec urna tristique, efficitur justo non, pellentesque velit.
