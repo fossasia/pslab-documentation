@@ -22,7 +22,7 @@ A multimeter is an electronic tool used to measure various electrical properties
     * `CH1` (16.5V to -16.5V)
     * `CH2` (16.5V to -16.5V)
     * `CH3` (3.3V to -3.3V)
-    * `VOL` (3.3V to -3.3V)
+    * `VOL` (3.3V to 0V)
     * `CAP` (Voltage Measurement on CAP)
 
 * **For measuring frequency (Up to 4 MHz) or clock pulses:**
@@ -74,7 +74,7 @@ Measure the voltage of a battery using PSLab.
    - **Count Pulse**
    - **Measure**
 4. Choose **VOL** in **Voltage**.
-5. Connect the voltage and ground terminals of the battery to the `VOL` and `GND` pins respectively using connecting wires.
+5. Connect the positive terminal of the battery to the `VOL` pin and the negative terminal to the `GND` pin using connecting wires. Do not reverse them, as `VOL` only accepts 0 to 3.3 V.
 6. The voltage is displayed and stored in the logs if the option is selected by the user.
 
 ### Observations
