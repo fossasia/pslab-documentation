@@ -22,19 +22,21 @@ sensor is unavailable, switch back to **In-built Sensor** on a compatible phone.
 To determine the geographic direction of a place using the PSLab app.
 
 ### Materials Required
-- Your Phone or Computer
+- A phone with a built-in magnetometer or a computer connected to a PSLab board with an HMC5883L
 - The **PSLab App** installed
 
 ### Procedure
 
 1. Open the **PSLab app**.
 2. Select the **Compass** instrument.
-3. Select **In-built Sensor**. Move the phone in a figure-eight motion if its compass readings need calibration.
-4. Now, rotate your device to face any cardinal direction.
+3. In **Sensor Source**, select the sensor you are using:
+    - **Phone:** Select **In-built Sensor**. Move the phone in a figure-eight motion if its compass readings need calibration.
+    - **Computer:** Connect the HMC5883L as described in [Choose the Sensor Source](#choose-the-sensor-source), then select **HMC5883L**.
+4. Rotate the phone or the external sensor to face a cardinal direction. Keep the external sensor level as you turn it.
 
 ### Observations
 
-- On rotating the device from one direction to another, the compass dial will rotate to denote the precise direction (N, S, E, W, or Subcardinal directions).
+- On rotating the phone or external sensor from one direction to another, the compass dial will rotate to denote the precise direction (N, S, E, W, or Subcardinal directions).
 - Alternatively, you may also select axes parallel to the ground like the **X-axis, Y-axis, or Z-axis** for advanced readings.
 - You can record the interaction using the built-in record option present in the top right corner of the instrument.
 
@@ -68,13 +70,13 @@ To learn how to use the PSLab compass alongside a physical map for navigating in
     This basic experiment doesn't consider elements like magnetic declination, which are critical for long-range navigation. Even with a 1-degree variance, you can drift significantly off course over long distances!
 
 ### Materials Required
-- Your Phone with the PSLab app installed
+- A phone with a built-in magnetometer and the PSLab app installed
 - A physical map (or a printed reference map)
 - A known initial location and destination
 
 ### Procedure
 
-1. **Initial setup:** Point your initial position and destination on the map and draw a straight line between them. Place your phone vertically on the map.
+1. **Initial setup:** Open **Compass**, then set **Sensor Source** to **In-built Sensor**. Mark your initial position and destination on the map and draw a straight line between them. Place your phone vertically on the map.
 2. **Orientation:** Orient your entire setup to face North with the help of the PSLab compass. The **N** on the compass should face the top of your screen, and the angle should read near **0 degrees**.
 3. **Knowing the proceeding angle:** After ensuring you are correctly oriented North, tilt your phone to align with the line you drew.
 4. Note down the angle formed (e.g., 270 degrees). This is your bearing.
