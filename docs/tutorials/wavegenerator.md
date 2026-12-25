@@ -26,8 +26,8 @@ You can use the PSLab to generate both analog and digital waves to test circuits
    - *Digital mode:* Connect the `SQ1`, `SQ2`, `SQ3` pins to the `CH1`, `CH2`, `CH3` pins respectively.
 2. Open the **Wave Generator** instrument in the PSLab app.
 3. Select either **Digital** or **Analog** mode.
-4. Set the desired frequency, phase, and duty cycle (in the case of Digital mode) values for Wave1 and Wave2 (Analog mode) or SQ1, SQ2, SQ3 (Digital mode).
-5. Select either a sine or triangular wave shape for `SI1` and `SI2` in analog mode.
+4. Set the desired frequency, phase, and duty cycle (in the case of Digital mode) values for Wave1 and Wave2 (Analog mode) or SQ1 to SQ4 (Digital mode).
+5. Select a sine, triangular or saw-tooth wave shape for `SI1` and `SI2` in analog mode.
 6. Use the **Play** button to directly launch the Oscilloscope or Logic Analyzer and view the waves you just generated.
 7. Use the **Save** button to store the wave configurations for later use.
 
