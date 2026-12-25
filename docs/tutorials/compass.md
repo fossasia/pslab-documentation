@@ -16,6 +16,10 @@ To use an external magnetometer, connect an HMC5883L to the PSLab I²C bus,
 connect the PSLab board to the app, and select **HMC5883L**. If the board or
 sensor is unavailable, switch back to **In-built Sensor** on a compatible phone.
 
+When using the HMC5883L with a phone, keep both the phone and the sensor level
+while taking readings. The app uses the phone's accelerometer to compensate
+for tilt, so tilting the phone separately can change the reported heading.
+
 ## Experiment 1: Basic Navigation
 
 ### Goal
