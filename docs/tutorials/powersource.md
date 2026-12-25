@@ -9,7 +9,7 @@ A power source is an instrument used to supply power to other equipment and sens
 **Voltage Sources:**
 - **PV1**: ± 5 V
 - **PV2**: ± 3.3 V
-- **PV3**: 0-3 V
+- **PV3**: 0-3.3 V
 
 **Current Sources:**
 - **PCS**: 0 - 3.3 mA
