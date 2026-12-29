@@ -21,7 +21,7 @@ Linux) and even Android phones.
 "Out of the box", PSLab can be used as an electronics workbench with a number of
 built-in features, including:
 
-- Desktop low-voltage power supply with three programmable voltage sources (±3.3 V, ±5 V, 0–3 V).
+- Desktop low-voltage power supply with three programmable voltage sources (±3.3 V, ±5 V, 0–3.3 V).
 - 3-channel[^1] oscilloscope with software selectable amplification stages.
 - Multimeter functions, including voltmeter and capacitance measurement.
 - Digital and analog function generators.
