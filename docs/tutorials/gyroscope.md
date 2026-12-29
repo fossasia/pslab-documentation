@@ -22,11 +22,14 @@ There is also an option to deeply configure the Gyroscope using the settings men
 
 
 
-You can change the update period, high limit, sensor gain, and can optionally include location data for your experiments.
+You can change the update period, the high and low limits, the active sensor and the sensor gain, turn on graph auto-scaling, and optionally include location data for your experiments.
 
-- **Update Period:** How fast the gyroscope updates motion (in milliseconds).
-- **High Limit:** How high of a rotational angle the motion can reach, recorded in radians.
-- **Sensor Gain:** The gain applied to the sensor during the rotational motion.
+- **Update Period:** How often the gyroscope reading is updated (in milliseconds).
+- **High Limit:** The largest positive angular velocity that is recorded, in rad/s. Faster rotations are recorded as this value.
+- **Low Limit:** The size of the largest negative angular velocity that is recorded, in rad/s.
+- **Active Sensor:** **In-built Sensor** for your device's gyroscope, or **MPU6050** or **MPU925X** for a sensor connected to the PSLab board.
+- **Sensor Gain:** A factor that every reading is multiplied by.
+- **Auto-Scale Graph:** Scales the graph axes to fit the data.
 - **Include Location Data:** Whether you want to include your GPS location coordinates alongside the logged gyroscope data.
 
 <div style="clear: both;"></div>

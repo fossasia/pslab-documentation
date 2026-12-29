@@ -69,16 +69,16 @@ Many modern sensors use digital communication protocols (like I2C). The PSLab na
 **Materials:**
 
 - PSLab device
-- I2C digital temperature and humidity sensor (e.g., BME280)
+- SHT21 temperature and humidity sensor (I2C)
 - The PSLab app
 - Necessary connecting jumper wires
 
 **Procedure:**
 
 1. Connect the digital sensor to the dedicated I2C pins on the PSLab: `VCC`, `GND`, `SDA` (Data), and `SCL` (Clock).
-2. Open the **PSLab app** and navigate to the **Sensor** instruments section.
-3. The app will automatically initialize communication with the sensor over the I2C bus.
-4. Open the specific instrument (e.g., Thermometer or Barometer) to read the temperature and humidity data.
+2. Connect the PSLab board to the app and open the **Sensors** instrument.
+3. Tap **Autoscan**. The app scans the I2C bus and lists the sensors it finds.
+4. Tap **SHT21** to read the temperature and humidity. The **Thermometer** instrument can also show the SHT21 temperature: select **SHT21** under **Active Sensor** in its configuration.
 5. Observe how the readings change under different conditions (e.g., breathing lightly on the sensor, moving it to different environments).
 
 !!! info "Data Logging"
