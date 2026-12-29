@@ -44,28 +44,23 @@ To power an LED using the PSLab inbuilt power supply.
 ### Materials Required
 - Your Phone or Computer
 - The **PSLab App** installed
-- White LED with a power rating of approximately 3.2V
+- Red LED with a forward voltage below 3.3 V
+- 1 kΩ current-limiting resistor
 - Connecting jumper wires
 
 ### Procedure
 
-![LED Power Setup](../images/power_source.jpg){ align="right" width="250" }
-
-1. Open the PSLab app.
-2. Select the **Power Source** option from the main menu.
-3. The app will display various power source options:
-   - **PV1**
-   - **PV2**
-   - **PV3**
-   - **PCS**
-4. Choose **Voltage Source 2 (PV2)** for this experiment and set its value to the LED voltage (~3.2V).
-5. Connect the `GND` pin and the `PV2` terminal to the LED's cathode (short leg) and anode (long leg) respectively using connecting wires.
-6. Adjust the power source knob in the app until the required voltage is reached.
-7. The LED will start glowing.
+1. Open **Power Source** in the PSLab app and set **PV2** to `0 V`.
+2. Connect **PV2** to one end of the resistor. Connect the other end to the
+   LED's anode (long leg), then connect the cathode (short leg) to **GND**.
+3. Slowly raise PV2 toward `3.3 V` until the LED lights. If it does not light,
+   return PV2 to `0 V` and check the wiring and LED polarity.
+4. Whenever you stop or abandon the experiment, set PV2 back to `0 V` before
+   closing the app or disconnecting the circuit.
 
 ### Observations
-- The LED illuminates cleanly when the correct voltage is applied.
-- The PSLab successfully and safely supplies the required power.
+- The LED starts to glow as the voltage rises.
+- The series resistor limits the current through the LED.
 
 ### Conclusion
 The PSLab power source can effectively power an external LED.
