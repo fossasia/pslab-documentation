@@ -30,7 +30,7 @@ Where **a** represents the scaling multiplier and **b** represents the curve slo
 
 - **Carbon Dioxide (CO2):** a ≈ 110.5, b ≈ -2.86
 - **Ammonia (NH3):** a ≈ 102.2, b ≈ -2.47
-- **Alcohol / Ethanol:** a ≈ 75.4, b ≈ -3.12
+- **Alcohol / Ethanol:** a ≈ 77.3, b ≈ -3.18
 
 !!! warning "Important Scientific Limitation"
     Because the sensor reacts to all of these gases simultaneously on the same electrical line, it cannot differentiate between them. For example, if you configure the configuration menu to display Ammonia (NH3), but alcohol fumes enter the room, the sensor will misinterpret the resistance drop and show a massive, false spike in Ammonia.
